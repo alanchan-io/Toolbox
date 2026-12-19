@@ -421,7 +421,7 @@ function renderSettings() {
   /* 意見回饋：開啟 GitHub Issues（低調放置，點擊以系統瀏覽器開啟） */
   document.getElementById('btn-feedback').addEventListener('click', (e) => {
     e.preventDefault();
-    bridge.openExternal('https://github.com/alanchan20121201-prog/Toolbox/issues/new');
+    bridge.openExternal('https://github.com/alanchan-io/Toolbox/issues/new');
   });
 
   /* 檢查應用程式更新 */

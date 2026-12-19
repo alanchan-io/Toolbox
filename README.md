@@ -7,7 +7,7 @@
 **模組化 · 輕量級 · 可擴展的 Windows 桌面效率中心**<br/>
 A modular, lightweight, extensible **Windows desktop efficiency center**.
 
-[![Version](https://img.shields.io/badge/version-1.0.4-2563EB?style=flat-square)](https://github.com/alanchan20121201-prog/Toolbox/releases)
+[![Version](https://img.shields.io/badge/version-1.0.4-2563EB?style=flat-square)](https://github.com/alanchan-io/Toolbox/releases)
 [![License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square)](LICENSE)
 [![Electron](https://img.shields.io/badge/Electron-31-47848F?style=flat-square)](https://www.electronjs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square)](#)
@@ -70,9 +70,9 @@ Any failure rolls back automatically — no half-installed tools.
 
 ### 📥 Installation (end users)
 
-1. Download the latest installer from [Releases](https://github.com/alanchan20121201-prog/Toolbox/releases):
+1. Download the latest installer from [Releases](https://github.com/alanchan-io/Toolbox/releases):
    ```
-   https://github.com/alanchan20121201-prog/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
+   https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
    ```
 2. Run the installer and launch **Toolbox**.
 3. Open the **Tool Shop**, click **Install** on any tool — it downloads the language-matching zip from GitHub and is ready to use immediately.
@@ -166,7 +166,7 @@ See `tool-preload.js` for the full list.
 
 1. Build with your release base URL (tools are picked up automatically, no registration):
    ```bash
-   node scripts/build-tools.js --base https://github.com/alanchan20121201-prog/Toolbox/releases/download/tool
+   node scripts/build-tools.js --base https://github.com/alanchan-io/Toolbox/releases/download/tool
    ```
 2. Upload the generated zips to a GitHub Release.
 3. Overwrite `tools.json` (and `update.json`) in the repo root.
@@ -287,9 +287,9 @@ Toolbox 是一个面向 Windows 的**模块化、轻量级、可扩展的桌面�
 
 ### 📥 安装（面向用户）
 
-1. 从 [Releases](https://github.com/alanchan20121201-prog/Toolbox/releases) 下载最新安装包：
+1. 从 [Releases](https://github.com/alanchan-io/Toolbox/releases) 下载最新安装包：
    ```
-   https://github.com/alanchan20121201-prog/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
+   https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
    ```
 2. 运行安装程序并启动 **Toolbox**。
 3. 打开**工具市集**，对任意工具点击**安装**——它会从 GitHub 下载对应语言的 zip，装好即可用。
@@ -383,7 +383,7 @@ await toolbox.notify({ title: 'OK', body: 'Done' });
 
 1. 带 release base 建置（工具会被自动扫描，无需注册）：
    ```bash
-   node scripts/build-tools.js --base https://github.com/alanchan20121201-prog/Toolbox/releases/download/tool
+   node scripts/build-tools.js --base https://github.com/alanchan-io/Toolbox/releases/download/tool
    ```
 2. 把生成的 zip 上传到 GitHub Release。
 3. 用新内容覆盖仓库根目录的 `tools.json`（和 `update.json`）。
@@ -484,9 +484,9 @@ Toolbox は Windows 向けの**モジュール式・軽量・拡張可能なデ�
 
 ### 📥 インストール（一般ユーザー向け）
 
-1. [Releases](https://github.com/alanchan20121201-prog/Toolbox/releases) から最新のインストーラをダウンロード：
+1. [Releases](https://github.com/alanchan-io/Toolbox/releases) から最新のインストーラをダウンロード：
    ```
-   https://github.com/alanchan20121201-prog/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
+   https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.4.exe
    ```
 2. インストーラを実行して **Toolbox** を起動。
 3. **ツールショップ**を開き、任意のツールの**インストール**をクリック——GitHub から言語に合った zip をダウンロードし、すぐに使えます。
@@ -580,7 +580,7 @@ await toolbox.notify({ title: 'OK', body: 'Done' });
 
 1. リリースのベース URL を指定してビルド（ツールは自動スキャンされ、登録は不要）：
    ```bash
-   node scripts/build-tools.js --base https://github.com/alanchan20121201-prog/Toolbox/releases/download/tool
+   node scripts/build-tools.js --base https://github.com/alanchan-io/Toolbox/releases/download/tool
    ```
 2. 生成された zip を GitHub Release にアップロード。
 3. リポジトリ直下の `tools.json`（と `update.json`）を新しい内容で上書き。

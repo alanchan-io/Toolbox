@@ -51,9 +51,9 @@ const CONFIG_PATH = path.join(TOOLBOX_HOME, 'config.json');
 const TOOL_DATA_DIR = path.join(TOOLBOX_HOME, 'tool-data');
 
 /** 生產環境的 GitHub 清單位址 */
-const PROD_MANIFEST_URL = 'https://raw.githubusercontent.com/alanchan20121201-prog/Toolbox/main/tools.json';
+const PROD_MANIFEST_URL = 'https://raw.githubusercontent.com/alanchan-io/Toolbox/main/tools.json';
 /** 生產環境的「應用程式更新」資訊位址（repo 根目錄的 update.json） */
-const PROD_UPDATE_URL = 'https://raw.githubusercontent.com/alanchan20121201-prog/Toolbox/main/update.json';
+const PROD_UPDATE_URL = 'https://raw.githubusercontent.com/alanchan-io/Toolbox/main/update.json';
 
 /* ------------------------------------------------------------------ *
  * 設定 (config.json)

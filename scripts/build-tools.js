@@ -31,7 +31,7 @@ const DIST = path.join(DEV_SERVER, 'dist');
 const ICONS = path.join(DEV_SERVER, 'icons');
 
 const LANGS = ['en', 'zh', 'jp'];
-const GITHUB_REPO = process.env.TOOLBOX_REPO || 'alanchan20121201-prog/Toolbox';
+const GITHUB_REPO = process.env.TOOLBOX_REPO || 'alanchan-io/Toolbox';
 // zip 檔名的語言後綴（用戶指定格式：appname-zh/jp/en-版本）
 const ZIP_LANG = { en: 'en', zh: 'zh', jp: 'jp' };
 const TOOL_SIZE = 128;
